@@ -4,7 +4,7 @@ Un busto di Socrate in 3D che spiega a voce gli argomenti delle mie dashboard di
 
 **Sito:** https://vfbrugnola.github.io/socrate_tutor/
 
-*NB*: Per un utilizzo ottimale, utilizzare il programma da desktop.
+*NB*: Per un'esperienza ottimale, utilizzare il programma da desktop.
 
 ## Argomenti
 - La Seconda guerra mondiale ([dashboard](https://vfbrugnola.github.io/storia_contemporanea/la-seconda-guerra-mondiale/))
