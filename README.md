@@ -8,6 +8,7 @@ Un busto di Socrate in 3D che spiega a voce gli argomenti delle mie dashboard di
 
 ## Argomenti
 - La Seconda guerra mondiale ([dashboard](https://vfbrugnola.github.io/storia_contemporanea/la-seconda-guerra-mondiale/))
+- La Rivoluzione francese ([dashboard](https://vfbrugnola.github.io/storia_moderna/la-rivoluzione-francese/))
 - Darwin e il darwinismo ([dashboard](https://vfbrugnola.github.io/storia_della_filosofia/darwin/))
 
 Altri sono in preparazione.
@@ -15,7 +16,7 @@ Altri sono in preparazione.
 ## Come funziona
 - Le risposte sono già scritte e la voce è registrata: mentre lo si usa non risponde nessuna intelligenza artificiale.
 - Le domande vengono abbinate alle risposte dentro il browser. Quello che si scrive non viene inviato né salvato.
-- Le schede sono state preparate con Claude (IA) a partire dai materiali dell'autore e sono in corso di revisione.
+- Le schede riassumono per la voce i testi delle dashboard dell'autore. Le ha preparate Claude (IA) e sono in corso di revisione.
 
 ## Crediti
 - Scultura di viso, barba e capelli: VFBrugnola. Codice sviluppato con Claude.
